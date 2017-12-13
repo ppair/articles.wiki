@@ -13,9 +13,9 @@
   得到的文本文件的基本结构:
   1. 若干个SET 命令, 设置环境变量
 
-  2. DELIMITER /*!*/; 这个是用于设置后面的风格符, 避免语SQL语句的分号干扰, 或者有存储过程造成分隔符歧义.一般是形如这样的一段:![a](https://wx1.sinaimg.cn/mw690/733db945gy1fme3yxun93j20mw03o3yc.jpg)
+  2. DELIMITER /*!*/; 这个是用于设置后面的风格符, 避免语SQL语句的分号干扰, 或者有存储过程造成分隔符歧义.
 
-  3. format description. 用于表示接下来的命令是日志文件,而不(只)是普通的SQL语句.
+  3. format description. 用于表示接下来的命令是日志文件,而不(只)是普通的SQL语句.一般是形如这样的一段:![a](https://wx1.sinaimg.cn/mw690/733db945gy1fme3yxun93j20mw03o3yc.jpg)
 
   3. 事务 1 .... 事务 N
 
